@@ -39,3 +39,25 @@
     color: white;
     text-decoration: none;
 }
+
+.banner01{
+    display: flex;
+    align-items: center;
+    background-image: url("img/banner01.jpg");
+    color: white;
+    width: 100vw;
+    min-height: 80vh;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.banner01 h1{
+    font-size: 70px;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.banner01 span{
+    color:aqua;
+}
