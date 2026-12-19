@@ -6,10 +6,10 @@
 }
 
 .header{
-    background-color: black;
-    color: white;
+    background-color: rgba(3, 3, 5, 0.934);
     width: 100%;
     padding: 1.5rem;
+    position: fixed;
 }
 
 .header-contenido{
