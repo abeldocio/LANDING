@@ -2,62 +2,141 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
 }
+
 .header{
     background-color: black;
     color: white;
     width: 100%;
-    padding: 1rem;
+    padding: 1.5rem;
 }
 
 .header-contenido{
     display: flex;
+    flex-direction: row;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
 }
 
-.logo {
+.logo{
     padding-left: 1rem;
     color: white;
     text-decoration: none;
+    font-size: 25px;
 }
 
 .texto-azul{
-    color: aqua;
+    color: #55B8FF;
 }
 
-.menu_nav ul{
+.menu-nav ul{
     display: flex;
+    flex-direction: row;
     align-items: center;
-    gap: 3rem;
+    gap: 3.5rem;
     list-style: none;
-    font-size: 12px;
+    font-size: 15px;
 }
 
-.menu_nav a{
+.menu-nav a{
     color: white;
     text-decoration: none;
 }
 
-.banner01{
-    display: flex;
-    align-items: center;
-    background-image: url("img/banner01.jpg");
+/* AL PASAR EL RATÓN ENCIMA, CAMBIA DE COLOR */
+.menu-nav a:hover{
+    color: #168BFF;
+}
+
+.boton-acceso{
+    border-radius: 30px;
+    padding: .5rem 1.5rem;
+    font-size: 15px;
     color: white;
-    width: 100vw;
-    min-height: 80vh;
+    background-color: #168BFF;
+    border: none;
+    cursor: pointer;
+}
+
+/* AL PASAR EL RATÓN ENCIMA, CAMBIA DE COLOR */
+.boton-acceso:hover{
+    background-color: #086dcc;
+}
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: .9rem 8rem;
+    background-image: url("img/hero.jpg");
+    color: white;
+    width: 100%;
+    min-height: 85dvh;
+    background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
 }
 
-.banner01 h1{
-    font-size: 70px;
+.hero h1{
+    font-size: 80px;
     font-weight: 900;
     line-height: 1;
     margin-bottom: 20px;
+    font-style: italic;
+    line-height: 1;
+    margin: 0 0 1.5rem 0;
 }
 
-.banner01 span{
-    color:aqua;
+.hero span{
+    color:#0095ff;
+}
+
+.hero p{
+    font-size: 17px;
+    line-height: 1.5;
+    color: #d1d5db;
+    max-width: 570px;
+    margin: 0 0 2rem 0;
+}
+
+.hero-botones{
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.hero-botones input:first-child{
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 700;
+    color: white;
+    background-color: #168BFF;
+    border: none;
+    cursor: pointer;
+}
+
+/* AL PASAR EL RATÓN ENCIMA, CAMBIA DE COLOR */
+.hero-botones input:first-child:hover{
+    background-color: #086dcc;
+}
+
+.hero-botones input:last-child{
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 700;
+    background-color: transparent;
+    color: white;
+    border: 1.5px solid white;
+    cursor: pointer;
+}
+
+/* AL PASAR EL RATÓN ENCIMA, CAMBIA DE COLOR */
+.hero-botones input:last-child:hover{
+    background-color: white;
+    color: black;
 }
