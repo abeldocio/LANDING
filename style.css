@@ -212,10 +212,6 @@
     border-radius: 15px;
 }
 
-.info-tarjeta:hover{
-    
-}
-
 .info-rutinas, .info-ejercicios{
     grid-column: span 3;
     grid-row: 1;
