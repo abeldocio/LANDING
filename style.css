@@ -252,7 +252,7 @@
 .rutinas{
     background-color: white;
     width: 100%;
-    padding: 1rem 3rem;
+    padding: 1rem 4rem 4rem 4rem;
     color: black;
 }
 
@@ -263,10 +263,11 @@
     gap: 1rem;
     align-items: center;
     max-width: 85rem;
+    margin: 0 3rem;
 }
 
 /*PARTE ARRIBA - TEXTO*/
-.rutinas-titulo{
+.titulo{
     color: #0798F2;
     font-size: 20px;
     letter-spacing: 1px;
@@ -329,4 +330,169 @@
 .rutinas-tarjeta:hover {
     border-color: #0798F2;
     box-shadow: 0 8px 25px #a1b1d2;
+}
+
+
+/*TODO ESTO ES DE LA PARTE DE LAS EJERCICIOS*/
+.ejercicios{
+    background-color: #080d14;
+    width: 100%;
+    padding: 5rem;
+    color:white;
+}
+
+.ejercicios-contenido{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 2fr;
+    gap: 2rem;
+    margin: 0 2rem;
+}
+
+
+/*PARTE ARRIBA - TITULO*/
+.ejercicios-arriba{
+    grid-column: 1;
+    grid-row: 1;
+    text-align: center;
+
+}
+
+.ejercicios-arriba h2{
+    font-size: 40px;
+    margin: 1rem 0;
+    font-style: italic;
+    letter-spacing: -0.02em;
+}
+
+.ejercicios-arriba span{
+    color:#0095ff;
+}
+
+.ejercicios-arriba p{
+    color: #d1d5db;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0 30rem;
+}
+
+
+/*PARTE ABAJO - TARJETAS*/
+.ejercicios-abajo{
+    grid-row: 2;
+    grid-column: 1;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+}
+
+.ejercicios-tarjeta{
+    background-color: #0f172a;
+    border: 1px solid #1e293b;
+    border-radius: 20px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.ejercicios-tarjeta span{
+    background-color: #0095ff24;
+    color: #38bdf8;
+    padding: .3rem .7rem;
+    border-radius: 10px;
+    margin-bottom: .4rem;
+    font-size: 10px;
+}
+
+.ejercicios-nuevos span {
+    background-color: #f59e0b1f;
+    color: #fbbf24;
+    padding: .3rem .7rem;
+    border-radius: 10px;
+    margin-bottom: .4rem;
+    font-size: 10px;
+}
+
+.ejercicios-tarjeta h3{
+    font-size: 30px;
+    font-style: italic;
+    margin: 0 0 .7rem 0;
+    color: white;
+}
+
+.ejercicios-tarjeta p{
+    color: #94a3b8;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0 0 1rem 0;
+    max-width: 32rem;
+}
+
+.tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-bottom: 1rem;
+}
+
+.tags span{
+    background-color: #0095ff14;
+    color: #7dd3fc;
+    border-radius: 10px;
+    padding: .4rem .8rem;
+    font-size: 13px;
+}
+
+.ejercicios-tarjeta ul{
+    list-style: none;
+    margin: 0 0 2rem 0;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.ejercicios-buscar ul{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+}
+
+.ejercicios-nuevos ul{
+    display: flex;
+    flex-direction: column;
+    gap: .3rem;
+}
+
+.boton-ver-ejercicios{
+    padding: .8rem 1.2rem;
+    border-radius: 40px;
+    font-size: 15px;
+    background-color: #0095ff;
+    color: white;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+}
+
+/* AL PASAR EL RATÓN ENCIMA, CAMBIA DE COLOR */
+.boton-ver-ejercicios:hover {
+    background-color: #007ce0;
+}
+
+.boton-crear-ejercicio{
+    padding: .8rem 1.2rem;
+    border-radius: 40px;
+    font-size: 15px;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* AL PASAR EL RATÓN ENCIMA, CAMBIA DE COLOR */
+.boton-crear-ejercicio:hover{
+    background-color: white;
+    color: black;
 }
