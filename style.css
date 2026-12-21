@@ -161,7 +161,7 @@
     grid-template-columns: 1.5fr 2fr;
     gap: 3rem;
     align-items: center;
-    max-width: 85rem;
+    max-width: 95rem;
 }
 
 
@@ -201,7 +201,7 @@
     grid-template-columns: repeat(6,1fr);
     grid-template-rows: repeat(2,1fr);
     align-items: center;
-    gap: 1rem;
+    gap: .5rem;
 }
 
 .info-tarjeta{
@@ -209,9 +209,10 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 2.5rem;
+    padding: 2rem;
     gap: 1rem;
-    border: 1px solid #111827;
+    background-color: #0f172a8a;
+    border: 1px solid #26364baa;
     border-radius: 15px;
 }
 
@@ -373,7 +374,7 @@
     color: #d1d5db;
     font-size: 15px;
     line-height: 1.5;
-    margin: 0 27.5rem;
+    max-width: 55rem;
 }
 
 
@@ -396,7 +397,7 @@
     align-items: flex-start;
 }
 
-.ejercicios-tarjeta span{
+.ejercicios-tarjeta > span{
     background-color: #0095ff24;
     color: #38bdf8;
     padding: .3rem .7rem;
@@ -495,4 +496,11 @@
 .boton-crear-ejercicio:hover{
     background-color: white;
     color: black;
+}
+
+
+.footer{
+    background-color: #030305;
+    width: 100%;
+    padding: 1.5rem;
 }
