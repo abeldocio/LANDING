@@ -51,7 +51,7 @@
 
 /* AL PASAR EL RATÓN ENCIMA, CAMBIA DE COLOR */
 .menu-nav a:hover{
-    color: #168BFF;
+    color: #007ce0;
 }
 
 .boton-acceso{
@@ -127,7 +127,7 @@
 
 /* AL PASAR EL RATÓN ENCIMA, CAMBIA DE COLOR */
 .hero-botones input:first-child:hover{
-    background-color: #086dcc;
+    background-color: #007ce0;
 }
 
 .hero-botones input:last-child{
@@ -474,7 +474,7 @@
     padding: .8rem 1.2rem;
     border-radius: 40px;
     font-size: 15px;
-    background-color: #0095ff;
+    background-color: #168BFF;
     color: white;
     cursor: pointer;
     border: none;
@@ -564,7 +564,7 @@
 /*PARTE DERECHA - TEXTO*/
 .progreso-derecha{
     flex: 1;
-    border-left: 2px solid #168BFA;
+    border-left: 2px solid #168BFF;
     padding-left: 3rem;
 }
 
@@ -594,6 +594,11 @@
     border-radius: 15px;
     font-weight: bold;
     cursor: pointer;
+}
+
+/* AL PASAR EL RATÓN ENCIMA, CAMBIA DE COLOR */
+.boton-progreso:hover{
+    background-color:#007ce0;
 }
 
 .footer{
