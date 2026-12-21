@@ -103,7 +103,7 @@
 .hero p{
     font-size: 17px;
     line-height: 1.5;
-    color: #d1d5db;
+    color: #aab5c2;
     max-width: 570px;
     margin: 0 0 2rem 0;
 }
@@ -376,7 +376,7 @@
 }
 
 .ejercicios-arriba p{
-    color: #d1d5db;
+    color: #aab5c2;
     font-size: 15px;
     line-height: 1.5;
     max-width: 28rem;
@@ -508,7 +508,7 @@
 .progreso{
     background-color: white;
     width: 100%;
-    padding: 5rem;
+    padding: 7em 5rem;
     color: black;
 }
 
@@ -557,12 +557,44 @@
 }
 
 .paso p{
-    color: black;
+    color: #333538;
 }
 
 
 /*PARTE DERECHA - TEXTO*/
+.progreso-derecha{
+    flex: 1;
+    border-left: 2px solid #168BFA;
+    padding-left: 3rem;
+}
 
+.progreso-derecha h2{
+    color: black;
+    font-size: 40px;
+    font-style: italic;
+    margin: 1.5rem 0;
+}
+
+.progreso-derecha span{
+    color:#168BFF;
+}
+
+.progreso-derecha p{
+    color: #333538;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+}
+
+.boton-progreso{
+    background-color: #168BFF;
+    color: white;
+    border: none;
+    padding: .5rem 1.2rem;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
 
 .footer{
     background-color: #030305;
