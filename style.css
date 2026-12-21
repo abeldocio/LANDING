@@ -165,7 +165,7 @@
 }
 
 
-/*PARTE IZQUIERDAV- TEXTO*/
+/*PARTE IZQUIERDA - TEXTO*/
 .info-titulo{
     color: #0798F2;
     font-size: 35px;
@@ -261,7 +261,7 @@
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows: repeat(2,1fr);
-    gap: 1rem;
+    gap: 2rem;
     align-items: center;
     max-width: 85rem;
     margin: 0 3rem;
@@ -278,6 +278,9 @@
 .rutinas-arriba{
     grid-column: 1;
     grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
 }
 
@@ -355,8 +358,10 @@
 .ejercicios-arriba{
     grid-column: 1;
     grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
-
 }
 
 .ejercicios-arriba h2{
@@ -374,7 +379,7 @@
     color: #d1d5db;
     font-size: 15px;
     line-height: 1.5;
-    max-width: 55rem;
+    max-width: 28rem;
 }
 
 
@@ -497,6 +502,66 @@
     background-color: white;
     color: black;
 }
+
+
+/*TODO ESTO ES LA PARTE DE PROGRESO*/
+.progreso{
+    background-color: white;
+    width: 100%;
+    padding: 5rem;
+    color: black;
+}
+
+.progreso-contenido{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 1fr;
+    gap: 2rem;
+    align-items: center;
+    max-width: 85rem;
+    margin: 0 3rem;
+}
+
+/*PARTE IZQUIERDA - PASOS*/
+.progreso-izquierda{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.paso{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.progreso-icono{
+    width: 50px;
+    height: 50px;
+    border: 2.5px solid #168BFA;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.progreso-icono img{
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.paso h3{
+    color:#168BFA;
+    margin-bottom: .2rem;
+}
+
+.paso p{
+    color: black;
+}
+
+
+/*PARTE DERECHA - TEXTO*/
 
 
 .footer{
