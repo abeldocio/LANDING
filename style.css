@@ -76,11 +76,11 @@
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    padding: .9rem 8rem;
+    padding: 1rem 8rem;
     background-image: url("img/hero.jpg");
     color: white;
     width: 100%;
-    min-height: 85dvh;
+    min-height: 95vh;
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -90,10 +90,9 @@
     font-size: 80px;
     font-weight: 900;
     line-height: 1;
-    margin-bottom: 20px;
     font-style: italic;
     line-height: 1;
-    margin: 0 0 1.5rem 0;
+    margin: 2rem 0;
 }
 
 .hero span{
@@ -105,7 +104,7 @@
     line-height: 1.5;
     color: #aab5c2;
     max-width: 570px;
-    margin: 0 0 2rem 0;
+    margin: 0 0 2.5rem 0;
 }
 
 .hero-botones{
@@ -152,7 +151,7 @@
 .info{
     background-color: #080d14;
     width: 100%;
-    padding: 5rem;
+    padding: 7rem 5rem;
     color:white;
 }
 
@@ -253,7 +252,7 @@
 .rutinas{
     background-color: white;
     width: 100%;
-    padding: 1rem 4rem 4rem 4rem;
+    padding: 2rem 4rem 6rem 4rem;
     color: black;
 }
 
@@ -526,7 +525,7 @@
 .progreso-izquierda{
     display: flex;
     flex-direction: column;
-    gap: 2rem;
+    gap: 4rem;
 }
 
 .paso{
@@ -553,11 +552,12 @@
 
 .paso h3{
     color:#168BFA;
-    margin-bottom: .2rem;
+    margin-bottom: .5rem;
 }
 
 .paso p{
     color: #333538;
+    font-size: 14px;
 }
 
 
@@ -570,9 +570,9 @@
 
 .progreso-derecha h2{
     color: black;
-    font-size: 40px;
+    font-size: 45px;
     font-style: italic;
-    margin: 1.5rem 0;
+    margin: 3.5rem 0 2rem 0;
 }
 
 .progreso-derecha span{
@@ -581,9 +581,9 @@
 
 .progreso-derecha p{
     color: #333538;
-    font-size: 15px;
-    line-height: 1.5;
-    margin-bottom: 1.5rem;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 3rem;
 }
 
 .boton-progreso{
@@ -594,6 +594,7 @@
     border-radius: 15px;
     font-weight: bold;
     cursor: pointer;
+    font-size: 16px;
 }
 
 /* AL PASAR EL RATÓN ENCIMA, CAMBIA DE COLOR */
